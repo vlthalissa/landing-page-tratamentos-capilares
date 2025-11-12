@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Telma Souza | Tratamentos Capilares — Brilho, Saúde e Autoestima
+    </title>
+    <meta
+      name="description"
+      content="Recupere o brilho e a saúde do seu cabelo com tratamentos personalizados por Telma Souza. Agende sua avaliação gratuita e sinta a diferença."
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // Paleta profissional sofisticada
+              primary: {
+                50: "#fdf2f8",
+                100: "#fce7f3",
+                200: "#fbcfe8",
+                300: "#f9a8d4",
+                400: "#f472b6",
+                500: "#ec4899", // Rosa principal
+                600: "#db2777",
+                700: "#be185d",
+              },
+              accent: {
+                50: "#fffbeb",
+                100: "#fef3c7",
+                200: "#fde68a",
+                300: "#fcd34d",
+                400: "#fbbf24",
+                500: "#f59e0b", // Dourado principal
+                600: "#d97706",
+                700: "#b45309",
+              },
+              neutral: {
+                50: "#fafaf9",
+                100: "#f5f5f4",
+                200: "#e7e5e4",
+                300: "#d6d3d1",
+                400: "#a8a29e",
+                500: "#78716c",
+                600: "#57534e",
+                700: "#44403c",
+              },
+            },
+            fontFamily: {
+              script: ["Dancing Script", "cursive"],
+              serif: ["Cormorant Garamond", "serif"],
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans antialiased">
+    <!-- Header fixo -->
+    <header
+      class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md shadow-sm z-50 border-b border-primary-100"
+    >
+      <nav class="container mx-auto px-4 lg:px-8 py-4">
+        <div class="flex justify-between items-center">
+          <div
+            class="font-script text-2xl lg:text-3xl text-accent-500 font-bold"
+          >
+            Telma Souza
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden lg:flex space-x-8">
+            <a
+              href="#inicio"
+              class="text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Início</a
+            >
+            <a
+              href="#tratamentos"
+              class="text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Tratamentos</a
+            >
+            <a
+              href="#sobre"
+              class="text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Sobre</a
+            >
+            <a
+              href="#depoimentos"
+              class="text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Depoimentos</a
+            >
+            <a
+              href="#contato"
+              class="text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Contato</a
+            >
+          </div>
+
+          <button
+          <button
+            onclick="abrirWhatsApp()"
+            class="btn-primary text-white px-4 lg:px-6 py-2 lg:py-3 rounded-full font-semibold text-sm lg:text-base hidden lg:inline-flex"
+          >
+            <i class="fas fa-calendar-alt mr-2"></i>
+            <span class="hidden sm:inline">Agende seu horário</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="menu-toggle" class="lg:hidden text-neutral-600 text-xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="lg:hidden hidden mt-4 pb-4 border-t border-primary-100 pt-4"
+        >
+          <div class="space-y-3">
+            <a
+              href="#inicio"
+              class="block text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Início</a
+            >
+            <a
+              href="#tratamentos"
+              class="block text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Tratamentos</a
+            >
+            <a
+              href="#sobre"
+              class="block text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Sobre</a
+            >
+            <a
+              href="#depoimentos"
+              class="block text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Depoimentos</a
+            >
+            <a
+              href="#contato"
+              class="block text-neutral-600 hover:text-primary-500 transition font-medium"
+              >Contato</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="inicio"
+      class="hero-gradient min-h-screen flex items-center pt-20 lg:pt-24"
+    >
+      <div class="container mx-auto px-4 lg:px-8 py-12 lg:py-20">
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+          <div class="order-2 lg:order-1 text-center lg:text-left">
+            <h1
+              class="font-serif text-3xl sm:text-4xl lg:text-6xl font-semibold text-neutral-800 leading-tight mb-6"
+            >
+              Restaure a beleza e força dos seus cabelos com o toque de
+              <span class="text-accent-500 font-script font-bold block mt-2"
+                >Telma Souza</span
+              >
+            </h1>
+
+            <p
+              class="text-lg lg:text-xl text-neutral-600 mb-8 leading-relaxed max-w-lg mx-auto lg:mx-0"
+            >
+              Tratamentos capilares personalizados que devolvem brilho, saúde e
+              confiança.
+            </p>
+
+            <div
+              class="flex flex-col sm:flex-row gap-4 items-center justify-center lg:justify-start"
+            >
+              <button
+                onclick="abrirWhatsApp()"
+                class="btn-primary text-white px-6 lg:px-8 py-4 rounded-full font-semibold text-base lg:text-lg w-full sm:w-auto"
+              >
+                <i class="fas fa-calendar-alt mr-2"></i>
+                Agendar avaliação gratuita
+              </button>
+
+              <div class="flex items-center text-sm text-neutral-500">
+                <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                Primeira consulta sem compromisso
+              </div>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div
+              class="flex items-center justify-center lg:justify-start mt-8 space-x-6"
+            >
+              <div class="flex items-center">
+                <div class="flex text-accent-500 text-sm mr-2">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <span class="text-neutral-600 text-sm">5.0</span>
+              </div>
+              <div class="text-neutral-600 text-sm">
+                +200 clientes satisfeitas
+              </div>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <div class="relative max-w-lg mx-auto">
+              <img
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Mulher com cabelo saudável e brilhante"
+                class="rounded-2xl shadow-2xl w-full h-[400px] lg:h-[500px] object-cover"
+              />
+              <div
+                class="absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg border border-primary-100"
+              >
+                <div class="flex items-center">
+                  <i class="fas fa-award text-accent-500 text-lg mr-2"></i>
+                  <span class="text-neutral-700 text-sm font-medium"
+                    >Profissional Certificada</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Tratamentos -->
+    <section id="tratamentos" class="py-16 lg:py-24 bg-white">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12 lg:mb-16">
+          <h2
+            class="font-serif text-3xl lg:text-4xl font-semibold text-neutral-800 mb-4"
+          >
+            Cuidados capilares que transformam
+          </h2>
+          <p class="text-lg text-neutral-600 max-w-2xl mx-auto">
+            Descubra tratamentos personalizados para cada tipo de cabelo e
+            necessidade
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Hidratação -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-primary-100 to-primary-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-tint text-primary-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Hidratação Profunda
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Restaura a maciez e elasticidade dos fios com nutrientes
+              essenciais.
+            </p>
+          </div>
+
+          <!-- Reconstrução -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-accent-100 to-accent-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-magic text-accent-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Reconstrução Capilar
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Fortalece desde o córtex, reparando danos químicos e físicos.
+            </p>
+          </div>
+
+          <!-- Produtos Naturais -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-green-100 to-green-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-leaf text-green-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Produtos Veganos
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Ingredientes naturais e seguros, livres de componentes tóxicos.
+            </p>
+          </div>
+
+          <!-- Redução de Volume -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-purple-100 to-purple-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-wind text-purple-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Redução de Volume
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Disciplina os fios rebeldes proporcionando brilho e maciez.
+            </p>
+          </div>
+
+          <!-- Corte Personalizado -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-pink-100 to-pink-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-cut text-pink-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Corte Personalizado
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Estilo único que valoriza seu formato de rosto e personalidade.
+            </p>
+          </div>
+
+          <!-- Coloração -->
+          <div
+            class="glass-card p-6 lg:p-8 rounded-2xl hover:scale-105 transition-all duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full flex items-center justify-center mb-6"
+            >
+              <i class="fas fa-palette text-orange-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-3">
+              Coloração
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Cores vibrantes e duradouras com técnicas modernas e seguras.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria Antes e Depois -->
+    <section class="py-16 lg:py-24 bg-neutral-50">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12 lg:mb-16">
+          <h2
+            class="font-serif text-3xl lg:text-4xl font-semibold text-neutral-800 mb-4"
+          >
+            Transformações Reais
+          </h2>
+          <p class="text-lg text-neutral-600 max-w-2xl mx-auto">
+            Veja os resultados incríveis que nossos tratamentos proporcionam
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Antes/Depois 1 -->
+          <div class="before-after">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Clique para ver o DEPOIS</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antes/Depois 2 -->
+          <div class="before-after">
+            <img
+              src="https://images.pexels.com/photos/8834043/pexels-photo-8834043.jpeg"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Hidratação Profunda</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antes/Depois 3 -->
+          <div class="before-after">
+            <img
+              src="https://images.pexels.com/photos/3993446/pexels-photo-3993446.jpeg"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Reconstrução Capilar</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antes/Depois 4 -->
+          <div class="before-after">
+            <img
+              src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Redução de Volume</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antes/Depois 5 -->
+          <div class="before-after">
+            <img
+              src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Coloração + Corte</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antes/Depois 6 -->
+          <div class="before-after">
+            <img
+              src="https://images.unsplash.com/photo-1526045478516-99145907023c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Antes do tratamento"
+            />
+            <div class="after-overlay">
+              <div class="text-center text-white">
+                <i class="fas fa-eye text-3xl mb-2"></i>
+                <p class="font-semibold">Tratamento Completo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <button
+            onclick="window.open('https://instagram.com/telmasouzatratamentos', '_blank')"
+            class="btn-secondary px-6 lg:px-8 py-3 lg:py-4 rounded-full font-semibold"
+          >
+            <i class="fab fa-instagram mr-2"></i>
+            Veja mais no Instagram
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Por que escolher -->
+    <section id="sobre" class="py-16 lg:py-24 bg-white">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12 lg:mb-16">
+          <h2
+            class="font-serif text-3xl lg:text-4xl font-semibold text-neutral-800 mb-4"
+          >
+            Por que escolher Telma Souza?
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8 lg:gap-12">
+          <div class="text-center">
+            <div
+              class="w-20 h-20 bg-gradient-to-br from-primary-100 to-primary-200 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-user-graduate text-primary-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-4">
+              Profissional Especialista
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Formação especializada em saúde capilar com diagnósticos
+              personalizados para cada tipo de cabelo.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <div
+              class="w-20 h-20 bg-gradient-to-br from-accent-100 to-accent-200 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-heart text-accent-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-4">
+              Ambiente Acolhedor
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Espaço pensado para seu conforto e bem-estar, proporcionando uma
+              experiência única e relaxante.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <div
+              class="w-20 h-20 bg-gradient-to-br from-green-100 to-green-200 rounded-full flex items-center justify-center mx-auto mb-6"
+            >
+              <i class="fas fa-chart-line text-green-500 text-2xl"></i>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-neutral-800 mb-4">
+              Resultados Visíveis
+            </h3>
+            <p class="text-neutral-600 leading-relaxed">
+              Transformações reais desde a primeira sessão, focando na estética
+              e saúde dos seus fios.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-16 lg:py-24 bg-primary-50">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12 lg:mb-16">
+          <h2
+            class="font-serif text-3xl lg:text-4xl font-semibold text-neutral-800 mb-4"
+          >
+            O que nossas clientes dizem
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+          <!-- Depoimento 1 -->
+          <div class="bg-white p-6 lg:p-8 rounded-2xl shadow-lg">
+            <div class="flex text-accent-500 mb-4">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="text-neutral-700 mb-6 italic">
+              "Meu cabelo nunca esteve tão forte e brilhante! A Telma é uma
+              profissional incrível, muito cuidadosa e atenciosa."
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://images.pexels.com/photos/19313968/pexels-photo-19313968.jpeg"
+                alt="Mariana"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-neutral-800">Mariana Silva</h4>
+                <p class="text-sm text-neutral-600">29 anos</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 2 -->
+          <div class="bg-white p-6 lg:p-8 rounded-2xl shadow-lg">
+            <div class="flex text-accent-500 mb-4">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="text-neutral-700 mb-6 italic">
+              "Ambiente maravilhoso e resultados surpreendentes! Meu cabelo
+              estava muito danificado e agora está lindo."
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Ana"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-neutral-800">Ana Beatriz</h4>
+                <p class="text-sm text-neutral-600">34 anos</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 3 -->
+          <div class="bg-white p-6 lg:p-8 rounded-2xl shadow-lg">
+            <div class="flex text-accent-500 mb-4">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="text-neutral-700 mb-6 italic">
+              "Profissionalismo e carinho em cada atendimento. Recomendo de
+              olhos fechados!"
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Carolina"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-neutral-800">Carolina Santos</h4>
+                <p class="text-sm text-neutral-600">27 anos</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato/Agendamento -->
+    <section id="contato" class="py-16 lg:py-24 bg-white">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+          <div>
+            <h2
+              class="font-serif text-3xl lg:text-4xl font-semibold text-neutral-800 mb-6"
+            >
+              Pronta para se apaixonar pelo seu cabelo novamente?
+            </h2>
+            <p class="text-lg text-neutral-600 mb-8">
+              Agende sua consulta e descubra o tratamento ideal para você.
+              Primeira avaliação gratuita!
+            </p>
+
+            <button
+              onclick="abrirWhatsApp()"
+              class="btn-primary text-white px-8 py-4 rounded-full font-semibold text-lg mb-8 w-full sm:w-auto"
+            >
+              <i class="fab fa-whatsapp mr-2"></i>
+              Agendar agora pelo WhatsApp
+            </button>
+
+            <div class="space-y-4">
+              <div class="flex items-center">
+                <i
+                  class="fas fa-map-marker-alt text-primary-500 mr-4 text-xl"
+                ></i>
+                <div>
+                  <p class="font-semibold text-neutral-800">Endereço</p>
+                  <p class="text-neutral-600">
+                    Rua das Flores, 123 - Centro<br />São Paulo, SP - CEP:
+                    01234-567
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center">
+                <i class="fas fa-phone text-primary-500 mr-4 text-xl"></i>
+                <div>
+                  <p class="font-semibold text-neutral-800">Telefone</p>
+                  <p class="text-neutral-600">(11) 99999-9999</p>
+                </div>
+              </div>
+
+              <div class="flex items-center">
+                <i class="fas fa-clock text-primary-500 mr-4 text-xl"></i>
+                <div>
+                  <p class="font-semibold text-neutral-800">
+                    Horário de Funcionamento
+                  </p>
+                  <p class="text-neutral-600">
+                    Segunda à Sexta: 9h às 18h<br />Sábado: 9h às 16h
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-first lg:order-last">
+            <div class="h-80 lg:h-96 rounded-2xl overflow-hidden shadow-lg">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0814399659894!2d-46.633309!3d-23.5613298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5a2b2ed7f3a1%3A0xab35da2f5ca62674!2sSeculo!5e0!3m2!1spt!2sbr!4v1638360245235!5m2!1spt!2sbr"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-neutral-800 text-white py-12">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="grid lg:grid-cols-3 gap-8 items-center">
+          <div class="text-center lg:text-left">
+            <div class="font-script text-3xl text-accent-500 mb-4">
+              Telma Souza
+            </div>
+            <p class="text-neutral-300 italic">
+              "Cuidar dos seus cabelos é cuidar da sua autoestima."
+            </p>
+          </div>
+
+          <div class="text-center">
+            <h4 class="font-semibold mb-4">Links Rápidos</h4>
+            <div class="space-y-2">
+              <a
+                href="#inicio"
+                class="block text-neutral-300 hover:text-accent-500 transition"
+                >Início</a
+              >
+              <a
+                href="#tratamentos"
+                class="block text-neutral-300 hover:text-accent-500 transition"
+                >Tratamentos</a
+              >
+              <a
+                href="#depoimentos"
+                class="block text-neutral-300 hover:text-accent-500 transition"
+                >Depoimentos</a
+              >
+              <a
+                href="#contato"
+                class="block text-neutral-300 hover:text-accent-500 transition"
+                >Contato</a
+              >
+            </div>
+          </div>
+
+          <div class="text-center lg:text-right">
+            <h4 class="font-semibold mb-4">Redes Sociais</h4>
+            <div class="flex justify-center lg:justify-end space-x-4">
+              <a
+                href="https://instagram.com/telmasouzatratamentos"
+                target="_blank"
+                class="w-12 h-12 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition"
+              >
+                <i class="fab fa-instagram text-white text-xl"></i>
+              </a>
+              <a
+                href="https://wa.me/5511999999999"
+                target="_blank"
+                class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center hover:scale-110 transition"
+              >
+                <i class="fab fa-whatsapp text-white text-xl"></i>
+              </a>
+              <a
+                href="#"
+                class="w-12 h-12 bg-neutral-700 rounded-full flex items-center justify-center hover:scale-110 transition"
+              >
+                <i class="fab fa-tiktok text-white text-xl"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-neutral-700 pt-8 mt-8 text-center">
+          <p class="text-neutral-400">
+            © 2025 Telma Souza Tratamentos Capilares. Todos os direitos
+            reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <div class="floating-whatsapp">
+      <button onclick="abrirWhatsApp()">
+        <i class="fab fa-whatsapp text-2xl"></i>
+      </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
